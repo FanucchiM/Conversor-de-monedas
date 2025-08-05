@@ -3,7 +3,7 @@ Hay 12 tipo de conversiones:
 
 1) USD - Dólar estadounidense
 2) EUR - Euro
-3) 3) GBP - Libra esterlina
+3) GBP - Libra esterlina
 4) JPY - Yen japonés
 5) CHF - Franco suizo
 6) CAD - Dólar canadiense
